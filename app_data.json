@@ -42,6 +42,25 @@
 }
   ],
   "courses": [
+   {
+  "title": " 🎓 التذبذب التربوي بين الوالدين وأثره على المراهقين ",
+  "institution": "🎙 أ. وفاء عمر بدر   ",
+  "date": "  الخميس 20 أغسطس  ",
+  "time": " 6  م ",
+  "certificateType": " شهادة مجانا ",
+  "isFree": true,
+  "registrationLink": "https://us02web.zoom.us/j/82063015340"
+}, 
+    
+{
+  "title": "🎓 الذكاء الاصطناعي في حياتنا اليومية: وعي واستخدام آمن   ",
+  "institution": " 🎙 أ. ذكرى الحارثي  ",
+  "date": "  الخميس 20 أغسطس  ",
+  "time": " 8 م ",
+  "certificateType": " للفائدة ",
+  "isFree": true,
+  "registrationLink": "https://eu.bbcollab.com/collab/ui/session/guest/42774af4b5864c5a90241875867bc7d8"
+},
 {
   "title": "دورة في القاعدة المدنية - تعليم القراءة للمبتدئين  ",
   "institution": " فضيلة الشيخ د. عَبْدِ المُحْسِنِ بْنِ مُحَمَّدٍ القَاسِمِ وَفَّقَهُ الله  ",
